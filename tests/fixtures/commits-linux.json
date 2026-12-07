@@ -1,0 +1,84 @@
+[
+  {
+    "sha": "292ac9b693fa0ccb541abb54c60a8507507ce364",
+    "node_id": "C_kwDOACN7MtoAKDI5MmFjOWI2OTNmYTBjY2I1NDFhYmI1NGM2MGE4NTA3NTA3Y2UzNjQ",
+    "commit": {
+      "author": {
+        "name": "Linus Torvalds",
+        "email": "torvalds@linux-foundation.org",
+        "date": "2026-12-06T22:33:56Z"
+      },
+      "committer": {
+        "name": "Linus Torvalds",
+        "email": "torvalds@linux-foundation.org",
+        "date": "2026-12-06T22:33:56Z"
+      },
+      "message": "Linux 7.4-rc6",
+      "tree": {
+        "sha": "5f43bb84d59eb5f898bce1b91796831b3a30c1c0",
+        "url": "https://api.github.com/repos/torvalds/linux/git/trees/5f43bb84d59eb5f898bce1b91796831b3a30c1c0"
+      },
+      "url": "https://api.github.com/repos/torvalds/linux/git/commits/292ac9b693fa0ccb541abb54c60a8507507ce364",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/torvalds/linux/commits/292ac9b693fa0ccb541abb54c60a8507507ce364",
+    "html_url": "https://github.com/torvalds/linux/commit/292ac9b693fa0ccb541abb54c60a8507507ce364",
+    "comments_url": "https://api.github.com/repos/torvalds/linux/commits/292ac9b693fa0ccb541abb54c60a8507507ce364/comments",
+    "author": {
+      "login": "torvalds",
+      "id": 1024025,
+      "node_id": "MDQ6VXNlcjEwMjQwMjU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1024025?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/torvalds",
+      "html_url": "https://github.com/torvalds",
+      "followers_url": "https://api.github.com/users/torvalds/followers",
+      "following_url": "https://api.github.com/users/torvalds/following{/other_user}",
+      "gists_url": "https://api.github.com/users/torvalds/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/torvalds/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/torvalds/subscriptions",
+      "organizations_url": "https://api.github.com/users/torvalds/orgs",
+      "repos_url": "https://api.github.com/users/torvalds/repos",
+      "events_url": "https://api.github.com/users/torvalds/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/torvalds/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "torvalds",
+      "id": 1024025,
+      "node_id": "MDQ6VXNlcjEwMjQwMjU=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1024025?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/torvalds",
+      "html_url": "https://github.com/torvalds",
+      "followers_url": "https://api.github.com/users/torvalds/followers",
+      "following_url": "https://api.github.com/users/torvalds/following{/other_user}",
+      "gists_url": "https://api.github.com/users/torvalds/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/torvalds/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/torvalds/subscriptions",
+      "organizations_url": "https://api.github.com/users/torvalds/orgs",
+      "repos_url": "https://api.github.com/users/torvalds/repos",
+      "events_url": "https://api.github.com/users/torvalds/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/torvalds/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "530b1298053f061019cf07dc73e77ddd1448e96d",
+        "url": "https://api.github.com/repos/torvalds/linux/commits/530b1298053f061019cf07dc73e77ddd1448e96d",
+        "html_url": "https://github.com/torvalds/linux/commit/530b1298053f061019cf07dc73e77ddd1448e96d"
+      }
+    ]
+  }
+]

@@ -1,0 +1,244 @@
+[
+  {
+    "sha": "19897d4361eee2ca648f2da10aa3fc97c9bff73d",
+    "node_id": "C_kwDOWJ14YdoAKDE5ODk3ZDQzNjFlZWUyY2E2NDhmMmRhMTBhYTNmYzk3YzliZmY3M2Q",
+    "commit": {
+      "author": {
+        "name": "Pandaeus",
+        "email": "taufiksopian54@gmail.com",
+        "date": "2026-12-07T08:00:40Z"
+      },
+      "committer": {
+        "name": "Pandaeus",
+        "email": "taufiksopian54@gmail.com",
+        "date": "2026-12-07T08:00:40Z"
+      },
+      "message": "README: drop stale (placeholder until published) line, repo is live",
+      "tree": {
+        "sha": "8bd7472f229c73f9896720d80fcba27e64ae9b2c",
+        "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/git/trees/8bd7472f229c73f9896720d80fcba27e64ae9b2c"
+      },
+      "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/git/commits/19897d4361eee2ca648f2da10aa3fc97c9bff73d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/19897d4361eee2ca648f2da10aa3fc97c9bff73d",
+    "html_url": "https://github.com/Pandaeus54/zano-chain-health-monitor/commit/19897d4361eee2ca648f2da10aa3fc97c9bff73d",
+    "comments_url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/19897d4361eee2ca648f2da10aa3fc97c9bff73d/comments",
+    "author": {
+      "login": "Pandaeus54",
+      "id": 184828221,
+      "node_id": "U_kgDOCwRBPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184828221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Pandaeus54",
+      "html_url": "https://github.com/Pandaeus54",
+      "followers_url": "https://api.github.com/users/Pandaeus54/followers",
+      "following_url": "https://api.github.com/users/Pandaeus54/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Pandaeus54/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Pandaeus54/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Pandaeus54/subscriptions",
+      "organizations_url": "https://api.github.com/users/Pandaeus54/orgs",
+      "repos_url": "https://api.github.com/users/Pandaeus54/repos",
+      "events_url": "https://api.github.com/users/Pandaeus54/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Pandaeus54/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Pandaeus54",
+      "id": 184828221,
+      "node_id": "U_kgDOCwRBPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184828221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Pandaeus54",
+      "html_url": "https://github.com/Pandaeus54",
+      "followers_url": "https://api.github.com/users/Pandaeus54/followers",
+      "following_url": "https://api.github.com/users/Pandaeus54/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Pandaeus54/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Pandaeus54/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Pandaeus54/subscriptions",
+      "organizations_url": "https://api.github.com/users/Pandaeus54/orgs",
+      "repos_url": "https://api.github.com/users/Pandaeus54/repos",
+      "events_url": "https://api.github.com/users/Pandaeus54/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Pandaeus54/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a11122dcc62f2929ec1f2e3a7a6371696dd5d18a",
+        "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/a11122dcc62f2929ec1f2e3a7a6371696dd5d18a",
+        "html_url": "https://github.com/Pandaeus54/zano-chain-health-monitor/commit/a11122dcc62f2929ec1f2e3a7a6371696dd5d18a"
+      }
+    ]
+  },
+  {
+    "sha": "a11122dcc62f2929ec1f2e3a7a6371696dd5d18a",
+    "node_id": "C_kwDOWJ14YdoAKGExMTEyMmRjYzYyZjI5MjllYzFmMmUzYTdhNjM3MTY5NmRkNWQxOGE",
+    "commit": {
+      "author": {
+        "name": "Pandaeus",
+        "email": "taufiksopian54@gmail.com",
+        "date": "2026-12-07T07:49:49Z"
+      },
+      "committer": {
+        "name": "Pandaeus",
+        "email": "taufiksopian54@gmail.com",
+        "date": "2026-12-07T07:49:49Z"
+      },
+      "message": "Zano Chain Health & Fork-Readiness Monitor v0.1.0",
+      "tree": {
+        "sha": "dff783a5bf64fba1a70387dbb69942bf914892d9",
+        "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/git/trees/dff783a5bf64fba1a70387dbb69942bf914892d9"
+      },
+      "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/git/commits/a11122dcc62f2929ec1f2e3a7a6371696dd5d18a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/a11122dcc62f2929ec1f2e3a7a6371696dd5d18a",
+    "html_url": "https://github.com/Pandaeus54/zano-chain-health-monitor/commit/a11122dcc62f2929ec1f2e3a7a6371696dd5d18a",
+    "comments_url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/a11122dcc62f2929ec1f2e3a7a6371696dd5d18a/comments",
+    "author": {
+      "login": "Pandaeus54",
+      "id": 184828221,
+      "node_id": "U_kgDOCwRBPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184828221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Pandaeus54",
+      "html_url": "https://github.com/Pandaeus54",
+      "followers_url": "https://api.github.com/users/Pandaeus54/followers",
+      "following_url": "https://api.github.com/users/Pandaeus54/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Pandaeus54/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Pandaeus54/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Pandaeus54/subscriptions",
+      "organizations_url": "https://api.github.com/users/Pandaeus54/orgs",
+      "repos_url": "https://api.github.com/users/Pandaeus54/repos",
+      "events_url": "https://api.github.com/users/Pandaeus54/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Pandaeus54/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Pandaeus54",
+      "id": 184828221,
+      "node_id": "U_kgDOCwRBPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184828221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Pandaeus54",
+      "html_url": "https://github.com/Pandaeus54",
+      "followers_url": "https://api.github.com/users/Pandaeus54/followers",
+      "following_url": "https://api.github.com/users/Pandaeus54/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Pandaeus54/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Pandaeus54/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Pandaeus54/subscriptions",
+      "organizations_url": "https://api.github.com/users/Pandaeus54/orgs",
+      "repos_url": "https://api.github.com/users/Pandaeus54/repos",
+      "events_url": "https://api.github.com/users/Pandaeus54/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Pandaeus54/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "6664148dacff33c8d7364f5716857405eaef44e2",
+        "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/6664148dacff33c8d7364f5716857405eaef44e2",
+        "html_url": "https://github.com/Pandaeus54/zano-chain-health-monitor/commit/6664148dacff33c8d7364f5716857405eaef44e2"
+      }
+    ]
+  },
+  {
+    "sha": "6664148dacff33c8d7364f5716857405eaef44e2",
+    "node_id": "C_kwDOWJ14YdoAKDY2NjQxNDhkYWNmZjMzYzhkNzM2NGY1NzE2ODU3NDA1ZWFlZjQ0ZTI",
+    "commit": {
+      "author": {
+        "name": "Pandaeus",
+        "email": "taufiksopian54@gmail.com",
+        "date": "2026-12-07T07:49:47Z"
+      },
+      "committer": {
+        "name": "Pandaeus",
+        "email": "taufiksopian54@gmail.com",
+        "date": "2026-12-07T07:49:47Z"
+      },
+      "message": "Initial commit",
+      "tree": {
+        "sha": "f93e3a1a1525fb5b91020da86e44810c87a2d7bc",
+        "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/git/trees/f93e3a1a1525fb5b91020da86e44810c87a2d7bc"
+      },
+      "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/git/commits/6664148dacff33c8d7364f5716857405eaef44e2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/6664148dacff33c8d7364f5716857405eaef44e2",
+    "html_url": "https://github.com/Pandaeus54/zano-chain-health-monitor/commit/6664148dacff33c8d7364f5716857405eaef44e2",
+    "comments_url": "https://api.github.com/repos/Pandaeus54/zano-chain-health-monitor/commits/6664148dacff33c8d7364f5716857405eaef44e2/comments",
+    "author": {
+      "login": "Pandaeus54",
+      "id": 184828221,
+      "node_id": "U_kgDOCwRBPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184828221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Pandaeus54",
+      "html_url": "https://github.com/Pandaeus54",
+      "followers_url": "https://api.github.com/users/Pandaeus54/followers",
+      "following_url": "https://api.github.com/users/Pandaeus54/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Pandaeus54/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Pandaeus54/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Pandaeus54/subscriptions",
+      "organizations_url": "https://api.github.com/users/Pandaeus54/orgs",
+      "repos_url": "https://api.github.com/users/Pandaeus54/repos",
+      "events_url": "https://api.github.com/users/Pandaeus54/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Pandaeus54/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "Pandaeus54",
+      "id": 184828221,
+      "node_id": "U_kgDOCwRBPQ",
+      "avatar_url": "https://avatars.githubusercontent.com/u/184828221?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/Pandaeus54",
+      "html_url": "https://github.com/Pandaeus54",
+      "followers_url": "https://api.github.com/users/Pandaeus54/followers",
+      "following_url": "https://api.github.com/users/Pandaeus54/following{/other_user}",
+      "gists_url": "https://api.github.com/users/Pandaeus54/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/Pandaeus54/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/Pandaeus54/subscriptions",
+      "organizations_url": "https://api.github.com/users/Pandaeus54/orgs",
+      "repos_url": "https://api.github.com/users/Pandaeus54/repos",
+      "events_url": "https://api.github.com/users/Pandaeus54/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/Pandaeus54/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+
+    ]
+  }
+]

@@ -1,0 +1,45 @@
+# agent-hub
+
+agent-hub is an agent-native command line hub. It is read-only: it only performs GET requests to public endpoints. It never authenticates, never signs in, never writes to any service, and never tracks users.
+
+Version: 0.1.0
+
+## Usage
+
+Run `agent-hub <adapter> <command>` for a domain command, or `agent-hub doctor`, `agent-hub savings`, `agent-hub llms` for core commands.
+
+## Output contract
+
+Every command prints one JSON object to stdout:
+success: {"ok": true, "data": {...}}
+failure: {"ok": false, "error": {"code", "message", "suggestion", "details"}}
+Logs and warnings go to stderr, never to stdout. The `llms` command is the one exception: it prints this plain-text document.
+
+Exit codes (sysexits): 0 success, 1 general failure, 2 misuse, 64 usage, 65 data or input, 69 unavailable, 74 I/O, 77 permission, 78 config.
+
+Global flags: --json (default), --table (human table), --verbose (log to stderr), --timeout SECONDS (default 30), --no-cache (skip the ETag cache). There is no --once flag yet; every command is one-shot by design.
+
+## Adapters
+
+### repo (v0.1.0)
+
+GitHub public repository health: check one repo, or list trending repos.
+
+- `agent-hub repo check`: Snapshot the health of one public repository.
+  - slug (required): Repository slug as owner/repo.
+  - format (optional): Output format: json (default) or table.
+- `agent-hub repo trending`: List trending public repositories.
+  - since (optional): Window: daily, weekly, or monthly.
+  - language (optional): Filter by programming language, e.g. python.
+
+## Quota
+
+GitHub API calls without authentication share a 60 requests per hour budget that is scarce and shared with other traffic from the same egress. agent-hub keeps an ETag cache, makes at most 4 API calls per repo check, and checks /rate_limit before a batch. A conditional request avoids re-downloading unchanged data; whether a 304 response counts against the quota cannot be guaranteed from every environment, so it is never promised.
+
+## Savings
+
+The `savings` command totals the local ledger at ~/.agent-hub/savings.jsonl. The ledger stores tokens only, estimated as bytes divided by 4 (stated as an estimate, never a measurement). Dollars are computed at read time from a reference rate, default $3.00 per 1 million tokens, always printed next to the dollar figure. When the counterfactual cannot be measured, the entry is recorded as "unknown", never as 0.
+
+## Privacy
+
+agent-hub performs GET requests to public endpoints only. It stores no credentials, no secrets, and no tracking data. Local files live under ~/.agent-hub/ (ETag cache and the savings ledger).
